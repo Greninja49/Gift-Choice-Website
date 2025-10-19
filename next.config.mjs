@@ -9,7 +9,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  evIndicators: false,
+  devIndicators: false,
 };
 
 export default nextConfig;
